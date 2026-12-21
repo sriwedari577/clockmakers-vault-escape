@@ -1,6 +1,6 @@
 [
   { "name": "1-cover.jpg", "query": "?shot=1&seed=1" },
   { "name": "2-keypad.jpg", "query": "?shot=2&seed=1" },
-  { "name": "3-clue-inventory.jpg", "query": "?shot=3&seed=1" },
+  { "name": "3-safe-dial.jpg", "query": "?shot=3&seed=1" },
   { "name": "4-escaped.jpg", "query": "?shot=4&seed=1" }
 ]
