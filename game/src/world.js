@@ -78,7 +78,7 @@ export function activate(g, id) {
       g.mode = 'escaped'; return say(g, 'Dawn air! You slip out as the first bell rings.', 'win');
     }
     case 'window': return say(g, 'Rooftops, a paling sky, and bars. The door is the only way.', 'click');
-    case 'cat': return say(g, 'The cat opens one eye, judges your lockpicking, and sleeps on.', 'cat');
+    case 'cat': return say(g, 'The guardian cat stares you down, bell silent. It has seen every escape attempt.', 'cat');
     default: return null;
   }
 }

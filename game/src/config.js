@@ -7,17 +7,17 @@ export const SAFE_DIAL_TARGET = 7;            // the seven stars again, on the s
 
 // Hotspots are tested in array order, so the small locks on the door come before the door itself.
 export const HOTSPOTS = [
-  { id: 'keypad',   x: 712, y: 238, w: 62,  h: 104, label: 'Keypad lock' },
-  { id: 'chain',    x: 618, y: 348, w: 72,  h: 72,  label: 'Chain padlock' },
-  { id: 'mainlock', x: 694, y: 446, w: 72,  h: 72,  label: 'Vault lock' },
+  { id: 'keypad',   x: 706, y: 232, w: 74,  h: 116, label: 'Keypad lock' },
+  { id: 'chain',    x: 618, y: 348, w: 76,  h: 84,  label: 'Chain padlock' },
+  { id: 'mainlock', x: 684, y: 484, w: 80,  h: 80,  label: 'Vault lock' },
   { id: 'clock',    x: 58,  y: 122, w: 146, h: 452, label: 'Grandfather clock' },
   { id: 'shelf',    x: 216, y: 146, w: 182, h: 338, label: 'Bookshelf' },
-  { id: 'painting', x: 408, y: 112, w: 122, h: 180, label: 'Painting: Dawn Count' },
+  { id: 'painting', x: 402, y: 100, w: 132, h: 204, label: 'Painting: Dawn Count' },
   { id: 'door',     x: 544, y: 100, w: 246, h: 524, label: 'Vault door' },
   { id: 'window',   x: 808, y: 110, w: 196, h: 252, label: 'Window' },
   { id: 'safe',     x: 1020, y: 142, w: 202, h: 210, label: 'Wall safe with dial' },
   { id: 'drawer',   x: 838, y: 448, w: 344, h: 104, label: 'Desk drawer' },
-  { id: 'cat',      x: 420, y: 540, w: 150, h: 70,  label: 'Sleeping cat' },
+  { id: 'cat',      x: 382, y: 408, w: 196, h: 216,  label: 'Guardian cat' },
 ];
 export const ITEMS = [
   { id: 'brass',  name: 'BRASS KEY',  color: '#e8b64c' },
@@ -28,7 +28,7 @@ export const ITEMS = [
 ];
 export const LOCK_NAMES = { chain: '1 CHAIN', keypad: '2 KEYPAD', main: '3 VAULT' };
 // Keypad overlay geometry, shared by the renderer and the input handler.
-export const KEYPAD = { x: 470, y: 150, w: 340, h: 430, bx: 505, by: 292, bw: 82, bh: 52, gap: 10 };
+export const KEYPAD = { x: 470, y: 150, w: 340, h: 430, bx: 505, by: 302, bw: 82, bh: 50, gap: 10 };
 export const SAFE_UI = { cx: 640, cy: 360, r: 118, openX: 545, openY: 510, openW: 190, openH: 52 };
 export const BEGIN_BTN = { x: 490, y: 540, w: 300, h: 58 };
 export const HINT_BTN = { x: 1036, y: 640, w: 104, h: 52 };
