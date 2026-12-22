@@ -104,7 +104,7 @@ export function miniClock(c, x, y, r, mins, rim = '#8a6420') {
 export function guardianCat(c, x, baseY, s = 1, t = 0) {
   c.save(); c.translate(x, baseY); c.scale(s, s);
   floorShadow(c, 0, 2, 92, 15);
-  const fur = '#2e2e38', furHi = '#45455a', stripe = 'rgba(247,236,210,.16)';
+  const fur = '#333344', furHi = '#5a5a76', stripe = 'rgba(255,233,163,.28)';
   // curled tail with stripes, tip flicking
   const flick = Math.sin(t * 1.7) * 7;
   c.strokeStyle = fur; c.lineWidth = 21; c.lineCap = 'round'; c.beginPath();
@@ -116,7 +116,10 @@ export function guardianCat(c, x, baseY, s = 1, t = 0) {
   // haunches + chest
   c.fillStyle = fur; c.beginPath(); c.ellipse(0, -52, 66, 56, 0, 0, 7); c.fill();
   c.beginPath(); c.ellipse(0, -96, 47, 58, 0, 0, 7); c.fill();
-  c.fillStyle = furHi; c.beginPath(); c.ellipse(0, -84, 29, 44, 0, 0, 7); c.fill();
+  c.fillStyle = '#e8dcc0'; c.beginPath(); c.ellipse(0, -82, 27, 42, 0, 0, 7); c.fill();
+  c.strokeStyle = 'rgba(255,205,110,.5)'; c.lineWidth = 4; c.beginPath();
+  c.ellipse(0, -78, 58, 72, 0, Math.PI * 1.12, Math.PI * 1.62); c.stroke();
+  c.beginPath(); c.ellipse(0, -78, 58, 72, 0, Math.PI * 1.38, Math.PI * 1.88); c.stroke();
   // front legs + paws
   c.fillStyle = fur; box(c, -34, -72, 24, 68, fur, 11); box(c, 10, -72, 24, 68, fur, 11);
   c.beginPath(); c.ellipse(-22, -6, 19, 10, 0, 0, 7); c.ellipse(22, -6, 19, 10, 0, 0, 7); c.fill();
@@ -133,15 +136,17 @@ export function guardianCat(c, x, baseY, s = 1, t = 0) {
   c.beginPath(); c.moveTo(-36, -176); c.lineTo(-40, -200); c.lineTo(-19, -186); c.closePath(); c.fill();
   c.beginPath(); c.moveTo(36, -176); c.lineTo(40, -200); c.lineTo(19, -186); c.closePath(); c.fill();
   c.fillStyle = fur; c.beginPath(); c.ellipse(0, -162, 48, 42, 0, 0, 7); c.fill();
-  c.fillStyle = furHi; c.beginPath(); c.ellipse(0, -146, 27, 20, 0, 0, 7); c.fill();
+  c.fillStyle = '#e8dcc0'; c.beginPath(); c.ellipse(0, -144, 28, 21, 0, 0, 7); c.fill();
+  c.strokeStyle = 'rgba(255,205,110,.55)'; c.lineWidth = 3.5; c.beginPath();
+  c.ellipse(0, -162, 48, 42, 0, Math.PI * 1.05, Math.PI * 1.95); c.stroke();
   // forehead stripes
   c.strokeStyle = stripe; c.lineWidth = 5;
   for (const dx of [-16, 0, 16]) line(c, dx, -198, dx * 0.8, -182, stripe, 5);
   // half-open amber eyes, slow blink
   const blink = (t % 4.6) > 4.42 ? 0.12 : 1;
   for (const dx of [-20, 20]) {
-    c.fillStyle = '#e8a33d'; c.beginPath(); c.ellipse(dx, -166, 10, 11 * blink, 0, 0, 7); c.fill();
-    if (blink > 0.5) { c.fillStyle = '#14141c'; c.beginPath(); c.ellipse(dx, -166, 3.4, 8, 0, 0, 7); c.fill(); }
+    c.fillStyle = '#ffb84d'; c.beginPath(); c.ellipse(dx, -166, 12, 13 * blink, 0, 0, 7); c.fill();
+    if (blink > 0.5) { c.fillStyle = '#14141c'; c.beginPath(); c.ellipse(dx, -166, 4, 9.5, 0, 0, 7); c.fill(); }
     c.strokeStyle = fur; c.lineWidth = 5; c.beginPath(); c.arc(dx, -170, 11, Math.PI * 1.08, Math.PI * 1.92); c.stroke();
   }
   // nose, mouth, whiskers
@@ -152,8 +157,8 @@ export function guardianCat(c, x, baseY, s = 1, t = 0) {
     line(c, sgn * 14, -146 + i * 5, sgn * 58, -152 + i * 9, 'rgba(247,236,210,.65)', 2.2);
   }
   // collar + bell
-  c.strokeStyle = '#b84a4a'; c.lineWidth = 11; c.beginPath(); c.arc(0, -128, 34, Math.PI * 0.18, Math.PI * 0.82); c.stroke();
-  c.fillStyle = GOLD; c.beginPath(); c.arc(0, -104, 11, 0, 7); c.fill();
+  c.strokeStyle = '#e04a4a'; c.lineWidth = 13; c.beginPath(); c.arc(0, -128, 34, Math.PI * 0.18, Math.PI * 0.82); c.stroke();
+  c.fillStyle = GOLD; c.beginPath(); c.arc(0, -102, 13, 0, 7); c.fill();
   line(c, -8, -100, 8, -100, '#7a5218', 3);
   c.fillStyle = '#7a5218'; c.beginPath(); c.arc(0, -97, 3, 0, 7); c.fill();
   c.restore();

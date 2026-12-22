@@ -31,7 +31,7 @@ export function attachInput(canvas, getGame, hooks) {
       if (inBox(x, y, { x: SAFE_UI.openX, y: SAFE_UI.openY, w: SAFE_UI.openW, h: SAFE_UI.openH })) return hooks.sound(safeOpenAttempt(game));
       const dx = x - SAFE_UI.cx, dy = y - SAFE_UI.cy;
       if (dx * dx + dy * dy < SAFE_UI.r * SAFE_UI.r) return hooks.sound(dialTurn(game, e.shiftKey ? -1 : 1));
-      if (x < 400 || x > 880 || y < 104 || y > 604) game.overlay = null;
+      if (x < 370 || x > 910 || y < 92 || y > 612) game.overlay = null;
       return;
     }
     if (game.overlay) { game.overlay = null; return; }       // note / painting close on any click
